@@ -1,0 +1,138 @@
+export const LEGAL_DIRECTIONS = [
+  {
+    id: 'konstitutsiya',
+    title: 'O‘zbekiston Respublikasi Konstitutsiyasi',
+    shortTitle: 'Konstitutsiya',
+    summary:
+      'Fuqarolarning asosiy huquqlari, bepul umumiy va oliy ta’lim kafolatlari, akademik erkinlik va yoshlar huquqlari.',
+    icon: 'Landmark',
+    accent: {
+      bg: 'bg-blue-50',
+      text: 'text-blue-700',
+      border: 'border-blue-200',
+      badge: 'bg-blue-100 text-blue-800',
+      gradient: 'from-blue-600 to-indigo-600',
+    },
+    lawRef: 'Yangi tahrir (2023), 50–51, 79-moddalar',
+    lexuzUrl: 'https://lex.uz/docs/6445145',
+  },
+  {
+    id: 'talim',
+    title: 'Ta’lim to‘g‘risidagi qonun',
+    shortTitle: 'Ta’lim qonuni',
+    summary:
+      'Oliy ta’lim shakllari, kredit-modul tizimi, ta’lim jarayoni ishtirokchilarining huquq va vakolatlari.',
+    icon: 'GraduationCap',
+    accent: {
+      bg: 'bg-indigo-50',
+      text: 'text-indigo-700',
+      border: 'border-indigo-200',
+      badge: 'bg-indigo-100 text-indigo-800',
+      gradient: 'from-indigo-600 to-violet-600',
+    },
+    lawRef: 'O‘RQ-637-son (23.09.2020)',
+    lexuzUrl: 'https://lex.uz/docs/5013007',
+  },
+  {
+    id: 'huquq-majburiyat',
+    title: 'Talabalarning huquq va majburiyatlari',
+    shortTitle: 'Huquq va majburiyat',
+    summary:
+      'Baholash shaffofligi, apellyatsiya, akademik ta’til olish tartibi hamda akademik halollik va intizom qoidalari.',
+    icon: 'Scale',
+    accent: {
+      bg: 'bg-amber-50',
+      text: 'text-amber-700',
+      border: 'border-amber-200',
+      badge: 'bg-amber-100 text-amber-800',
+      gradient: 'from-amber-500 to-orange-600',
+    },
+    lawRef: 'O‘RQ-637-son va VMQ-344',
+    lexuzUrl: 'https://lex.uz/docs/5443293',
+  },
+  {
+    id: 'mehnat',
+    title: 'Mehnat huquqi va talabalar bandligi',
+    shortTitle: 'Mehnat huquqi',
+    summary:
+      'O‘qishdan bo‘sh vaqtda ishlash, rasmiy mehnat shartnomasi, o‘quv ta’tillari va majburiy mehnatdan himoya.',
+    icon: 'Briefcase',
+    accent: {
+      bg: 'bg-emerald-50',
+      text: 'text-emerald-700',
+      border: 'border-emerald-200',
+      badge: 'bg-emerald-100 text-emerald-800',
+      gradient: 'from-emerald-600 to-teal-600',
+    },
+    lawRef: 'Mehnat kodeksi, O‘RQ-798-son',
+    lexuzUrl: 'https://lex.uz/docs/6257288',
+  },
+  {
+    id: 'stipendiya-kontrakt',
+    title: 'Stipendiya va kontrakt masalalari',
+    shortTitle: 'Stipendiya va kontrakt',
+    summary:
+      'Bazaviy va oshirilgan stipendiyalar, stipendiyali/stipendiyasiz kontrakt tanlovi hamda ijtimoiy himoya imtiyozlari.',
+    icon: 'Wallet',
+    accent: {
+      bg: 'bg-cyan-50',
+      text: 'text-cyan-700',
+      border: 'border-cyan-200',
+      badge: 'bg-cyan-100 text-cyan-800',
+      gradient: 'from-cyan-600 to-blue-600',
+    },
+    lawRef: 'VMQ-59-son (31.01.2020)',
+    lexuzUrl: 'https://lex.uz/docs/4710184',
+  },
+  {
+    id: 'ijara-yotoqxona',
+    title: 'Ijara va yotoqxona munosabatlari',
+    shortTitle: 'Ijara va yotoqxona',
+    summary:
+      'Talabalar turar joyiga onlayn navbat, 1-kurs kvotalari va ijara to‘lovining bir qismini budjetdan qoplab berish.',
+    icon: 'Home',
+    accent: {
+      bg: 'bg-rose-50',
+      text: 'text-rose-700',
+      border: 'border-rose-200',
+      badge: 'bg-rose-100 text-rose-800',
+      gradient: 'from-rose-600 to-pink-600',
+    },
+    lawRef: 'VMQ-376 va VMQ-605',
+    lexuzUrl: 'https://lex.uz/docs/5657514',
+  },
+  {
+    id: 'kiberxavfsizlik',
+    title: 'Internet xavfsizligi va kiberjinoyatlar',
+    shortTitle: 'Kiberxavfsizlik',
+    summary:
+      'Shaxsga doir ma’lumotlarni himoya qilish, onlayn firibgarlik va kiberbullingga qarshi huquqiy javobgarlik.',
+    icon: 'ShieldCheck',
+    accent: {
+      bg: 'bg-violet-50',
+      text: 'text-violet-700',
+      border: 'border-violet-200',
+      badge: 'bg-violet-100 text-violet-800',
+      gradient: 'from-violet-600 to-purple-600',
+    },
+    lawRef: 'O‘RQ-764 va O‘RQ-547',
+    lexuzUrl: 'https://lex.uz/docs/5954132',
+  },
+  {
+    id: 'yoshlar',
+    title: 'Yoshlarning huquqiy himoyasi',
+    shortTitle: 'Yoshlar himoyasi',
+    summary:
+      '14–30 yoshli fuqarolar va yosh mutaxassislar uchun davlat kafolatlari, bandlik va tadbirkorlikni qo‘llab-quvvatlash.',
+    icon: 'Users',
+    accent: {
+      bg: 'bg-sky-50',
+      text: 'text-sky-700',
+      border: 'border-sky-200',
+      badge: 'bg-sky-100 text-sky-800',
+      gradient: 'from-sky-600 to-indigo-600',
+    },
+    lawRef: 'O‘RQ-406-son (14.09.2016)',
+    lexuzUrl: 'https://lex.uz/docs/-3028393',
+  },
+]
