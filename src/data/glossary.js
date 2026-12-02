@@ -299,4 +299,44 @@ export const GLOSSARY_TERMS = [
     example: '“Stipendiya qo‘shimcha to‘lov” degan soxta havola orqali karta kodini so‘rash fishing hisoblanadi.',
     lawRef: 'O‘RQ-764, Jinoyat kodeksi',
   },
+  {
+    id: 'bhm',
+    term: 'BHM (Bazaviy hisoblash miqdori)',
+    letter: 'B',
+    category: 'Ma’muriy va moliya huquqi',
+    definition:
+      'Davlat bojlari, soliqlar, ma’muriy jarimalar va boshqa to‘lovlarni hisoblash uchun davlat tomonidan belgilanadigan tayanch pul birligi (2026-yilda 440 000 so‘m).',
+    example: '3 BHM miqdoridagi jarima 2026-yilda 3 × 440 000 = 1 320 000 so‘mga teng.',
+    lawRef: 'PF-115-son Farmon',
+  },
+  {
+    id: 'mamuriy-jarima',
+    term: 'Ma’muriy jarima',
+    letter: 'M',
+    category: 'Ma’muriy huquq',
+    definition:
+      'Ma’muriy huquqbuzarlik sodir etgan shaxsdan davlat foydasiga BHMga karra miqdorda undiriladigan pul jazosi.',
+    example: 'Jamoat joyida chekish yoki yo‘l harakati qoidasini buzish ma’muriy jarimaga sabab bo‘ladi.',
+    lawRef: 'MJtK (lex.uz/docs/97664)',
+  },
+  {
+    id: 'mayda-bezorilik',
+    term: 'Mayda bezorilik',
+    letter: 'M',
+    category: 'Ma’muriy huquq',
+    definition:
+      'Jamoat joylarida uyatsiz so‘kinish, fuqarolarga haqoratli tegishish va jamoat tartibi hamda osoyishtalikni buzuvchi xatti-harakatlar.',
+    example: 'MJtK 183-moddasiga ko‘ra mayda bezorilik 3–5 BHM jarima yoki 15 sutkagacha qamoqqa sabab bo‘ladi.',
+    lawRef: 'MJtK, 183-modda',
+  },
+  {
+    id: 'soddalashtirilgan-tolov',
+    term: 'Soddalashtirilgan jarima to‘lovi (50% chegirma)',
+    letter: 'S',
+    category: 'Ma’muriy huquq',
+    definition:
+      'Jarima qarori topshirilgan kundan boshlab 15 kun ichida ixtiyoriy to‘lansa jarimaning 50% idan, 30 kun ichida to‘lansa 30% idan ozod qilish tartibi.',
+    example: 'Sud qarori, shikoyat qilingan holatlar va 1 yil ichida takroriy huquqbuzarlikka chegirma qo‘llanmaydi.',
+    lawRef: 'MJtK, 332¹-modda',
+  },
 ]

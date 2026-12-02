@@ -1,6 +1,7 @@
 import { AnimatePresence, motion } from 'framer-motion'
 import {
   Award,
+  Calculator,
   CheckCircle2,
   ExternalLink,
   HelpCircle,
@@ -24,7 +25,10 @@ export function QuizSection({ quizResults, onRecordResult, onGoToCertificate }) 
   const startQuiz = (topicId, title) => {
     const pool =
       topicId === 'general'
-        ? QUIZ_QUESTIONS.slice(0, 10)
+        ? [
+            ...QUIZ_QUESTIONS.filter((q) => q.directionId !== 'jarimalar-bhm').slice(0, 9),
+            ...QUIZ_QUESTIONS.filter((q) => q.directionId === 'jarimalar-bhm').slice(0, 3),
+          ]
         : QUIZ_QUESTIONS.filter((q) => q.directionId === topicId)
     setActiveQuiz({ id: topicId, title, questions: pool })
     setCurrentIdx(0)
@@ -94,11 +98,11 @@ export function QuizSection({ quizResults, onRecordResult, onGoToCertificate }) 
               Sertifikat imtihoni
             </span>
             <h2 className="font-display text-xl font-extrabold sm:text-2xl">
-              Umumiy huquqiy imtihon (10 ta savol)
+              Umumiy huquqiy imtihon (12 ta savol)
             </h2>
             <p className="max-w-xl text-xs leading-relaxed text-slate-300 sm:text-sm">
-              Konstitutsiya, Ta’lim qonuni, stipendiya, ijara va mehnat huquqi bo‘yicha kompleks
-              bilimlaringizni sinab ko‘ring.
+              Konstitutsiya, Ta’lim qonuni, stipendiya, ijara, mehnat huquqi hamda BHM va MJtK
+              jarimalari bo‘yicha kompleks bilimlaringizni sinab ko‘ring.
             </p>
             {generalBest && (
               <p className="text-xs font-semibold text-emerald-300">
@@ -117,11 +121,51 @@ export function QuizSection({ quizResults, onRecordResult, onGoToCertificate }) 
           </button>
         </motion.div>
 
-        {/* 8 Topic Quizzes */}
+        {/* 8 Topic Quizzes + BHM & Jarimalar */}
         <h2 className="mt-10 font-display text-lg font-bold text-slate-900">
           Yo‘nalishlar bo‘yicha mavzuli testlar
         </h2>
         <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {(() => {
+            const bhmBest = getBestResult('jarimalar-bhm')
+            const bhmCount = QUIZ_QUESTIONS.filter(
+              (q) => q.directionId === 'jarimalar-bhm',
+            ).length
+            return (
+              <motion.div
+                whileHover={{ y: -3 }}
+                className="flex flex-col justify-between rounded-2xl border-2 border-amber-300 bg-amber-50/40 p-5 shadow-sm"
+              >
+                <div>
+                  <div className="flex items-center justify-between">
+                    <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-amber-100 text-amber-800">
+                      <Calculator className="h-5 w-5" />
+                    </span>
+                    <span className="rounded-full bg-amber-100 px-2.5 py-0.5 text-[11px] font-bold text-amber-800">
+                      {bhmCount} savol • Yangi
+                    </span>
+                  </div>
+                  <h3 className="mt-3 font-display text-sm font-bold text-slate-900">
+                    Jarimalar va BHM miqdori (MJtK)
+                  </h3>
+                  {bhmBest && (
+                    <p className="mt-2 text-xs font-semibold text-emerald-700">
+                      Natija: {bhmBest.score}/{bhmBest.total} ({bhmBest.percentage}%)
+                    </p>
+                  )}
+                </div>
+
+                <button
+                  type="button"
+                  onClick={() => startQuiz('jarimalar-bhm', 'Jarimalar va BHM miqdori (MJtK)')}
+                  className="mt-4 inline-flex w-full items-center justify-center gap-1.5 rounded-xl bg-amber-500 px-3.5 py-2 text-xs font-bold text-slate-950 transition hover:bg-amber-400"
+                >
+                  <Play className="h-3.5 w-3.5" />
+                  <span>{bhmBest ? 'Qayta topshirish' : 'Testni boshlash'}</span>
+                </button>
+              </motion.div>
+            )
+          })()}
           {LEGAL_DIRECTIONS.map((dir) => {
             const best = getBestResult(dir.id)
             const count = QUIZ_QUESTIONS.filter((q) => q.directionId === dir.id).length

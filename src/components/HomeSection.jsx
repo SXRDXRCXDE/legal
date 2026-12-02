@@ -4,15 +4,18 @@ import {
   Award,
   BookOpen,
   Briefcase,
+  Calculator,
   CheckCircle2,
   ExternalLink,
   FileText,
+  Gamepad2,
   HelpCircle,
   Library,
   ShieldCheck,
   Sparkles,
 } from 'lucide-react'
 import { LEGAL_DIRECTIONS } from '../data/directions'
+import { CURRENT_BHM, formatSum } from '../data/fines'
 import { LEXUZ_DOCUMENTS } from '../data/lexuzLibrary'
 import { DirectionIcon } from './DirectionIcon'
 
@@ -65,6 +68,13 @@ const PLATFORM_SECTIONS = [
     desc: 'Faol talabalar reytingi, XP ballar, nishonlar va sertifikat.',
     icon: Award,
     color: 'bg-cyan-50 text-cyan-700',
+  },
+  {
+    id: 'fines',
+    title: 'Jarimalar va BHM kalkulyatori',
+    desc: 'BHM miqdori, ko‘p uchraydigan MJtK jarimalari, 50% chegirma va interaktiv o‘yin.',
+    icon: Calculator,
+    color: 'bg-amber-50 text-amber-800',
   },
 ]
 
@@ -214,6 +224,49 @@ export function HomeSection({ onNavigate, onSelectDirection, progress, level }) 
               </div>
             </div>
           </motion.div>
+        </div>
+      </section>
+
+      {/* BHM & Jarimalar tezkor interaktiv bloki */}
+      <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="flex flex-col justify-between gap-6 rounded-3xl bg-gradient-to-r from-slate-900 via-blue-950 to-slate-900 p-6 text-white shadow-lg sm:flex-row sm:items-center sm:p-8">
+          <div className="space-y-2">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-400/20 px-3 py-1 text-xs font-bold text-amber-300">
+                <Calculator className="h-3.5 w-3.5" />
+                1 BHM = {formatSum(CURRENT_BHM)} (2026)
+              </span>
+              <span className="inline-flex items-center gap-1 rounded-full bg-emerald-400/20 px-3 py-1 text-xs font-bold text-emerald-300">
+                15 kunda to‘lansa -50% chegirma
+              </span>
+            </div>
+            <h2 className="font-display text-xl font-extrabold sm:text-2xl">
+              BHM kalkulyatori, MJtK jarimalari va “Jarimani top!” o‘yini
+            </h2>
+            <p className="max-w-2xl text-xs leading-relaxed text-slate-300 sm:text-sm">
+              Mayda bezorilik, haqorat, jamoat joyida chekish, tungi shovqin va yo‘l harakati
+              jarimalarini so‘mda hisoblang, stipendiya 30% qoidasini tekshiring va mini-o‘yinda XP
+              to‘plang.
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-2.5 shrink-0">
+            <button
+              type="button"
+              onClick={() => onNavigate('fines')}
+              className="inline-flex items-center gap-2 rounded-xl bg-amber-400 px-5 py-3 text-xs font-bold text-slate-950 transition hover:bg-amber-300 sm:text-sm"
+            >
+              <Calculator className="h-4 w-4" />
+              <span>BHM kalkulyatori</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => onNavigate('fines')}
+              className="inline-flex items-center gap-2 rounded-xl border border-white/20 bg-white/10 px-5 py-3 text-xs font-bold text-white transition hover:bg-white/15 sm:text-sm"
+            >
+              <Gamepad2 className="h-4 w-4 text-amber-300" />
+              <span>Jarimani top!</span>
+            </button>
+          </div>
         </div>
       </section>
 

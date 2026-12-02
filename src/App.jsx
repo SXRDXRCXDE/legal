@@ -1,6 +1,7 @@
 import { AnimatePresence, MotionConfig, motion } from 'framer-motion'
 import { useEffect, useState } from 'react'
 import { CasesSection } from './components/CasesSection'
+import { FinesSection } from './components/FinesSection'
 import { Footer } from './components/Footer'
 import { GlossarySection } from './components/GlossarySection'
 import { HomeSection } from './components/HomeSection'
@@ -16,6 +17,7 @@ const VALID_SECTIONS = new Set([
   'home',
   'knowledge',
   'rights',
+  'fines',
   'library',
   'quiz',
   'cases',
@@ -39,6 +41,7 @@ function App() {
     certificateUnlocked,
     markArticleRead,
     markCaseSolved,
+    markFineGameSolved,
     toggleSavedDoc,
     recordQuizResult,
     updateProfile,
@@ -100,6 +103,14 @@ function App() {
               )}
 
               {activeSection === 'rights' && <RightsSection />}
+
+              {activeSection === 'fines' && (
+                <FinesSection
+                  solvedFinesGame={progress.solvedFinesGame}
+                  onSolveFineGame={markFineGameSolved}
+                  onGoToQuiz={() => navigate('quiz')}
+                />
+              )}
 
               {activeSection === 'library' && (
                 <LibrarySection

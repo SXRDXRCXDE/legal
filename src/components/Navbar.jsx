@@ -47,7 +47,7 @@ export function Navbar({ activeSection, onNavigate, xp }) {
                 key={item.id}
                 type="button"
                 onClick={() => handleSelect(item.id)}
-                className={`relative flex items-center gap-1.5 rounded-xl px-3 py-2 text-xs font-semibold transition-colors ${
+                className={`relative flex items-center gap-1 rounded-xl px-2.5 py-2 text-xs font-semibold transition-colors ${
                   isActive ? 'text-white' : 'text-slate-600 hover:text-slate-900'
                 }`}
               >

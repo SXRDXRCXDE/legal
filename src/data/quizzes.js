@@ -328,4 +328,72 @@ export const QUIZ_QUESTIONS = [
     lawRef: 'O‘RQ-406-son Qonun',
     lexuzUrl: 'https://lex.uz/docs/-3028393',
   },
+
+  // 9. Jarimalar va BHM (MJtK) (6)
+  {
+    id: 'q-bhm-1',
+    directionId: 'jarimalar-bhm',
+    question: '2026-yilda O‘zbekistonda amaldagi 1 BHM (Bazaviy hisoblash miqdori) qancha so‘mni tashkil etadi?',
+    options: ['340 000 so‘m', '375 000 so‘m', '412 000 so‘m', '440 000 so‘m'],
+    correctIndex: 3,
+    explanation:
+      'O‘zbekiston Respublikasi Prezidentining PF-115-son Farmoniga asosan 2026-yilda 1 BHM miqdori 440 000 so‘m etib belgilangan (2025-yil 1-avgustdan 412 000 so‘m edi).',
+    lawRef: 'PF-115-son Farmon (23.06.2026)',
+    lexuzUrl: 'https://lex.uz/docs/97664',
+  },
+  {
+    id: 'q-bhm-2',
+    directionId: 'jarimalar-bhm',
+    question: 'MJtK 332¹-moddasiga ko‘ra, jarima qarori topshirilganidan keyin 15 kun ichida ixtiyoriy to‘lansa necha foiz chegirma beriladi?',
+    options: ['10% chegirma', '30% chegirma', '50% chegirma', 'Chegirma berilmaydi'],
+    correctIndex: 2,
+    explanation:
+      'MJtK 332¹-moddasiga binoan, qaror topshirilgan kundan boshlab 15 kun ichida jarimaning 50% i to‘lansa qolgan 50% idan ozod qilinadi (30 kun ichida to‘lansa 30% chegirma beriladi).',
+    lawRef: 'MJtK, 332¹-modda',
+    lexuzUrl: 'https://lex.uz/docs/97664',
+  },
+  {
+    id: 'q-bhm-3',
+    directionId: 'jarimalar-bhm',
+    question: 'Jamoat joylarida uyatsiz so‘kinish va fuqarolarga haqoratli tegishish (Mayda bezorilik, MJtK 183-modda) uchun qancha jarima belgilangan?',
+    options: ['1/3 BHM', '1 BHM', '3 BHmdan 5 BHmgacha (yoki 15 sutkagacha qamoq)', '50 BHM'],
+    correctIndex: 2,
+    explanation:
+      'MJtK 183-moddasiga muvofiq mayda bezorilik uchun BHMning 3 baravaridan 5 baravarigacha jarima yoki 15 sutkagacha ma’muriy qamoq qo‘llanadi.',
+    lawRef: 'MJtK, 183-modda',
+    lexuzUrl: 'https://lex.uz/docs/97664',
+  },
+  {
+    id: 'q-bhm-4',
+    directionId: 'jarimalar-bhm',
+    question: 'Shaxsning sha’ni va qadr-qimmatini qasddan kamsitish — haqorat qilish (MJtK 41-modda) uchun qancha jarima solinadi?',
+    options: ['1–3 BHM', '5–10 BHM', '20–40 BHM', '1/3 BHM'],
+    correctIndex: 2,
+    explanation:
+      'MJtK 41-moddasiga ko‘ra haqorat qilish uchun BHMning 20 baravaridan 40 baravarigacha miqdorda jarima belgilanadi.',
+    lawRef: 'MJtK, 41-modda',
+    lexuzUrl: 'https://lex.uz/docs/97664',
+  },
+  {
+    id: 'q-bhm-5',
+    directionId: 'jarimalar-bhm',
+    question: 'OTM hududi yoki jamoat joylarida (maxsus joydan tashqari) tamaki yoki elektron sigaret chekish uchun qancha jarima bor?',
+    options: ['1/3 BHM', '2 BHM', '5 BHM', '10 BHM'],
+    correctIndex: 0,
+    explanation:
+      'MJtK 56¹-moddasiga binoan jamoat joylarida tamaki va elektron sigaret iste’mol qilish BHMning uchdan bir qismi (1/3 BHM) miqdorida jarimaga sabab bo‘ladi.',
+    lawRef: 'MJtK, 56¹-modda',
+    lexuzUrl: 'https://lex.uz/docs/97664',
+  },
+  {
+    id: 'q-bhm-6',
+    directionId: 'jarimalar-bhm',
+    question: 'MJtK 192-moddasiga ko‘ra, qaysi soatlar oralig‘i “tungi vaqt” hisoblanib, shovqin qilish man etiladi?',
+    options: ['21:00 dan 08:00 gacha', '22:00 dan 07:00 gacha', '23:00 dan 06:00 gacha', '00:00 dan 05:00 gacha'],
+    correctIndex: 2,
+    explanation:
+      'MJtK 192-moddasiga ko‘ra soat 23:00 dan 06:00 gacha fuqarolarning osoyishtaligini buzish (baland musiqa, shovqin) uchun birinchi marta 1/3 BHM, takrorlansa 0.5 BHM jarima solinadi.',
+    lawRef: 'MJtK, 192-modda',
+    lexuzUrl: 'https://lex.uz/docs/97664',
+  },
 ]

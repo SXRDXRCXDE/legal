@@ -11,6 +11,7 @@ const DEFAULT_STATE = {
   xp: 0,
   readArticles: [],
   solvedCases: [],
+  solvedFinesGame: [],
   savedDocs: [],
   quizResults: [],
 }
@@ -29,6 +30,7 @@ function loadProgress() {
       },
       readArticles: Array.isArray(parsed.readArticles) ? parsed.readArticles : [],
       solvedCases: Array.isArray(parsed.solvedCases) ? parsed.solvedCases : [],
+      solvedFinesGame: Array.isArray(parsed.solvedFinesGame) ? parsed.solvedFinesGame : [],
       savedDocs: Array.isArray(parsed.savedDocs) ? parsed.savedDocs : [],
       quizResults: Array.isArray(parsed.quizResults) ? parsed.quizResults : [],
     }
@@ -79,6 +81,17 @@ export function useProgress() {
         ...prev,
         xp: prev.xp + xpReward,
         solvedCases: [...prev.solvedCases, caseId],
+      }
+    })
+  }, [])
+
+  const markFineGameSolved = useCallback((scenarioId, xpReward = 15) => {
+    setProgress((prev) => {
+      if (prev.solvedFinesGame.includes(scenarioId)) return prev
+      return {
+        ...prev,
+        xp: prev.xp + xpReward,
+        solvedFinesGame: [...prev.solvedFinesGame, scenarioId],
       }
     })
   }, [])
@@ -151,6 +164,7 @@ export function useProgress() {
     certificateUnlocked,
     markArticleRead,
     markCaseSolved,
+    markFineGameSolved,
     toggleSavedDoc,
     recordQuizResult,
     updateProfile,
